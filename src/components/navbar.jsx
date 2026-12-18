@@ -15,6 +15,9 @@ const Navbar = () => {
       <li>
         <Link href="/dashboard">Dashboard</Link>
       </li>
+      <li>
+        <Link href="/users">Users</Link>
+      </li>
     </>
   );
   return (
@@ -48,7 +51,7 @@ const Navbar = () => {
             </ul>
           </div>
           <Link href="/" className="btn btn-ghost text-xl">
-            Next App
+            Create Next App
           </Link>
         </div>
         <div className="navbar-center hidden lg:flex">
