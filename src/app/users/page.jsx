@@ -1,4 +1,9 @@
 import Link from "next/link";
+export const metadata = {
+  title: "Users",
+  description:
+    "Lorem ipsum dolor sit amet consectetur adipisicing elit. Pariatur, accusantium",
+};
 
 const UsersPage = async () => {
   "use cache";

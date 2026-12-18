@@ -1,5 +1,10 @@
 import Image from "next/image";
 import product5 from "../../assets/product-5.jpg";
+export const metadata = {
+  title: "Contact",
+  description:
+    "Lorem ipsum dolor sit amet consectetur adipisicing elit. Pariatur, accusantium",
+};
 
 const ContactPage = () => {
   return (
