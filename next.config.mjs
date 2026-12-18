@@ -15,6 +15,18 @@ const nextConfig = {
       },
     },
   },
+  // https://i.ibb.co.com/cS6JjV6w/5.png
+  images: {
+    remotePatterns: [
+      {
+        protocol: "https",
+        hostname: "i.ibb.co.com",
+        port: "",
+        pathname: "/**",
+        search: "",
+      },
+    ],
+  },
 };
 
 export default nextConfig;
