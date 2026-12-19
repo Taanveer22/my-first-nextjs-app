@@ -1,5 +1,6 @@
 import Image from "next/image";
-import product5 from "../../assets/product-5.jpg";
+import product5 from "../../assets/product-5.jpeg";
+
 export const metadata = {
   title: "Contact",
   description:
@@ -9,23 +10,30 @@ export const metadata = {
 const ContactPage = () => {
   return (
     <>
-      <h1 className="text-center text-2xl mt-4">Intenal Image</h1>
-      <div className="flex gap-6 m-12">
-        <Image
-          src="/product-3.jpg"
-          alt="product"
-          width={500}
-          height={500}
-        ></Image>
-        <Image src={product5} alt="product" width={600} height={400}></Image>
+      {/* internal */}
+      <h1 className="text-center text-2xl my-4">Intenal Image</h1>
+      <div className="flex justify-center items-center">
+        <div className="flex gap-6">
+          <Image
+            src="/product-3.jpeg"
+            alt="product"
+            width={370}
+            height={247}
+            loading="eager"
+          ></Image>
+          <Image src={product5} alt="product" width={370} height={247}></Image>
+        </div>
       </div>
-      <h1 className="text-center text-2xl">External Image</h1>
+
+      {/* external */}
+      <h1 className="text-center text-2xl my-4">External Image</h1>
       <div className="flex justify-center items-center">
         <Image
           src={`https://i.ibb.co.com/cS6JjV6w/5.png`}
           alt="coffee"
           width={300}
           height={200}
+          loading="eager"
           unoptimized
         ></Image>
       </div>

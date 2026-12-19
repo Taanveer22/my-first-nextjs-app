@@ -11,16 +11,13 @@ const UsersPage = async () => {
   const users = await data.json();
   // console.log(users);
   return (
-    <div>
+    <div className="max-w-7xl mx-auto">
       <h1 className="text-2xl text-center my-4">
         Total users here : {users.length}
       </h1>
       <div className="grid gap-6 grid-cols-1 sm:grid-cols-2 lg:grid-cols-4">
         {users.map((user) => (
-          <div
-            key={user?.id}
-            className="card bg-primary text-primary-content w-96"
-          >
+          <div key={user?.id} className="card bg-primary text-primary-content">
             <div className="card-body">
               <h2 className="card-title">{user?.name}</h2>
               <p>{user?.phone}</p>
