@@ -6,10 +6,10 @@ const userIdPage = async ({ params }) => {
   );
   const user = await data.json();
   // console.log(user);
-  
+
   return (
-    <div>
-      <div className="hero bg-blue-500 min-h-screen">
+    <div className="max-w-7xl mx-auto my-12">
+      <div className="hero bg-blue-400 min-h-screen">
         <div className="hero-content text-center">
           <div className="max-w-md">
             <h1 className="text-5xl font-bold">User No. {user.id}</h1>
